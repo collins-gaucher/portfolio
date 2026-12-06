@@ -18,7 +18,7 @@ import { Lien } from "../UI/Lien";
 
 import Photo_code from "../assets/Photo-code.png";
 import Site_voyage from "../assets/Site-voyage.png";
-import Site_debut from "../assets/Site-debut.png";
+// import Site_debut from "../assets/Site-debut.png";
 import Asimbo from '../assets/Asimbo.png'
 
 interface ContexteType {
@@ -482,7 +482,7 @@ const Accueil = () => {
           </Carte>
 
           {/* Projet Make My Lemonade */}
-          <Carte className="relative flex h-full min-w-0 flex-col overflow-hidden">
+          {/* <Carte className="relative flex h-full min-w-0 flex-col overflow-hidden">
             <img
               src={Site_debut}
               alt="Aperçu du site Make My Lemonade"
@@ -540,7 +540,7 @@ const Accueil = () => {
                 </Lien>
               </div>
             </div>
-          </Carte>
+          </Carte> */}
 
           {/* Projet Voyage Elite */}
           <Carte className="relative flex h-full min-w-0 flex-col overflow-hidden">
