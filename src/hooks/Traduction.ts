@@ -360,6 +360,14 @@ const Traductions: Record<string, { fr: string; en: string }> = {
     fr: "Qualité et écoute",
     en: "Quality and attentiveness"
   },
+  "PLATEFORME E-LEARNING": {
+    fr: "PLATEFORME E-LEARNING",
+    en: "E-LEARNING PLATFORM"
+  },
+  "Plateforme d'apprentissage en ligne permettant de découvrir les traditions et les langues locales, de suivre des cours interactifs, de pratiquer à travers des exercices et des simulations, et de suivre sa progression tout en valorisant les langues et cultures camerounaises.": {
+    fr: "Plateforme d'apprentissage en ligne permettant de découvrir les traditions et les langues locales, de suivre des cours interactifs, de pratiquer à travers des exercices et des simulations, et de suivre sa progression tout en valorisant les langues et cultures camerounaises.",
+    en: "An online learning platform for discovering local traditions and languages, taking interactive courses, practicing through exercises and simulations, and tracking one’s progress—all while promoting Cameroonian languages ​​and cultures."
+  }
 
 }
 

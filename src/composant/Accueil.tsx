@@ -19,6 +19,7 @@ import { Lien } from "../UI/Lien";
 import Photo_code from "../assets/Photo-code.png";
 import Site_voyage from "../assets/Site-voyage.png";
 import Site_debut from "../assets/Site-debut.png";
+import Asimbo from '../assets/Asimbo.png'
 
 interface ContexteType {
   langue: "fr" | "en";
@@ -229,7 +230,7 @@ const Accueil = () => {
             <div className="mt-4 flex flex-wrap justify-center gap-2">
               <Cadre>React</Cadre>
               <Cadre>TypeScript</Cadre>
-              <Cadre>Tailwind</Cadre>
+              <Cadre>Tailwind CSS</Cadre>
             </div>
           </motion.div>
 
@@ -419,7 +420,67 @@ const Accueil = () => {
             lg:gap-8 xl:grid-cols-2
             px-4
           "
-        >
+        > 
+          
+          {/* Projet Asimbo */}
+          <Carte className="relative flex h-full min-w-0 flex-col overflow-hidden">
+            <img
+              src={Asimbo}
+              alt="Aperçu du site Asimbo"
+              loading="lazy"
+              className="h-48 w-full object-cover object-top sm:h-56 lg:h-64"
+            />
+
+            <div className="absolute left-0 right-0 top-0 flex items-center justify-between gap-2 px-3 py-3">
+              <Cadre variant="Secondaire">
+                <Traduire lang={langue}>Web</Traduire>
+              </Cadre>
+
+              <Cadre variant="dernier">
+                <span className="h-2 w-2 animate-pulse rounded-full bg-green-500" />
+                <Traduire lang={langue}>En cours</Traduire>
+              </Cadre>
+            </div>
+
+            <div className="flex flex-1 flex-col gap-4 p-4 sm:p-5">
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 sm:text-2xl dark:text-gray-100">
+                  Asimbo
+                </h3>
+                <p className="mt-1 text-xs font-medium tracking-widest text-gray-500 sm:text-sm dark:text-gray-400">
+                  <Traduire lang={langue}>PLATEFORME E-LEARNING</Traduire>
+                </p>
+              </div>
+            
+
+              <p className="text-base leading-relaxed text-gray-600 sm:text-lg dark:text-gray-300">
+                <Traduire lang={langue}>
+                 Plateforme d'apprentissage en ligne permettant de découvrir les traditions et les langues locales, de suivre des cours interactifs, de pratiquer à travers des exercices et des simulations, et de suivre sa progression tout en valorisant les langues et cultures camerounaises.
+                </Traduire>
+              </p>
+
+              <div className="flex flex-wrap gap-2">
+                <Cadre>TypeScript</Cadre>
+                <Cadre>Tailwind CSS</Cadre>
+                <Cadre>PostgreSQL</Cadre>
+                <Cadre>Django</Cadre>
+              </div>
+
+              <div className="mt-auto pt-2">
+                <Lien
+                  href="https://asimbo-web.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  variant="ternaire"
+                  taille="lg"
+                >
+                  <Traduire lang={langue}>Voir le projet</Traduire>
+                  <ArrowRight size={18} />
+                </Lien>
+              </div>
+            </div>
+          </Carte>
+
           {/* Projet Make My Lemonade */}
           <Carte className="relative flex h-full min-w-0 flex-col overflow-hidden">
             <img
@@ -462,6 +523,7 @@ const Accueil = () => {
                 <Cadre>HTML</Cadre>
                 <Cadre>CSS</Cadre>
                 <Cadre>JavaScript</Cadre>
+                <Cadre>MySQL</Cadre>
                 <Cadre>Laravel</Cadre>
               </div>
 
