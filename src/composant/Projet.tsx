@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react'
 
 import Site_voyage from '../assets/Site-voyage.png'
 import Site_debut from '../assets/Site-debut.png'
-import Asimbo from '../assets/Asimbo.png'
+import Asimbo from '../assets/Asimbo.png'  
 
 import { Traduction } from '../hooks/Traduction'
 import { Carte } from '../UI/Carte'
