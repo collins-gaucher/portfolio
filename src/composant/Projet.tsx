@@ -39,6 +39,7 @@ const Projet = () => {
             langue
           )}
         </p>
+        
       </div>
 
       {/* Cartes des projets */}
