@@ -17,7 +17,6 @@ import { A } from "../UI/A";
 import { Lien } from "../UI/Lien";
 
 import Photo_code from "../assets/Photo-code.png";
-import Site_voyage from "../assets/Site-voyage.png";
 import Site_debut from "../assets/Site-debut.png";
 import Asimbo from '../assets/Asimbo.png'
 
@@ -530,62 +529,6 @@ const Accueil = () => {
               <div className="mt-auto pt-2">
                 <Lien
                   href="https://collins-gaucher.github.io/Nouveau/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  variant="ternaire"
-                  taille="lg"
-                >
-                  <Traduire lang={langue}>Voir le projet</Traduire>
-                  <ArrowRight size={18} />
-                </Lien>
-              </div>
-            </div>
-          </Carte>
-
-          {/* Projet Voyage Elite */}
-          <Carte className="relative flex h-full min-w-0 flex-col overflow-hidden">
-            <img
-              src={Site_voyage}
-              alt="Aperçu du site Voyage Elite"
-              loading="lazy"
-              className="h-48 w-full object-cover object-top sm:h-56 lg:h-64"
-            />
-
-            <div className="absolute left-0 right-0 top-0 flex items-center justify-between gap-2 px-3 py-3">
-              <Cadre variant="Secondaire">
-                <Traduire lang={langue}>Web</Traduire>
-              </Cadre>
-
-              <Cadre variant="dernier">
-                <Traduire lang={langue}>Terminé</Traduire>
-              </Cadre>
-            </div>
-
-            <div className="flex flex-1 flex-col gap-4 p-4 sm:p-5">
-              <div>
-                <h3 className="text-xl font-semibold text-gray-900 sm:text-2xl dark:text-gray-100">
-                  Voyage Elite
-                </h3>
-                <p className="mt-1 text-xs font-medium tracking-widest text-gray-500 sm:text-sm dark:text-gray-400">
-                  <Traduire lang={langue}>SITE VITRINE</Traduire>
-                </p>
-              </div>
-
-              <p className="text-base leading-relaxed text-gray-600 sm:text-lg dark:text-gray-300">
-                <Traduire lang={langue}>
-                  Site vitrine permettant de présenter l'entreprise et de
-                  faciliter la prise de contact par e-mail.
-                </Traduire>
-              </p>
-
-              <div className="flex flex-wrap gap-2">
-                <Cadre>TypeScript</Cadre>
-                <Cadre>Tailwind CSS</Cadre>
-              </div>
-
-              <div className="mt-auto pt-2">
-                <Lien
-                  href="https://collins-gaucher.github.io/Voyage/"
                   target="_blank"
                   rel="noopener noreferrer"
                   variant="ternaire"
