@@ -93,6 +93,8 @@ const Projet = () => {
               <Cadre>TypeScript</Cadre>
               <Cadre>Tailwind CSS</Cadre>
               <Cadre>PostgreSQL</Cadre>
+              <Cadre>IA & Machine Learning</Cadre>
+              <Cadre>FastAPI & APIRest</Cadre>
               <Cadre>Django</Cadre>
             </div>
 
