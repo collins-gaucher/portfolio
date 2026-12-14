@@ -90,11 +90,11 @@ const Projet = () => {
 
             {/* Technologies */}
             <div className="mb-6 flex flex-wrap gap-2">
+              <Cadre>React</Cadre>
               <Cadre>TypeScript</Cadre>
               <Cadre>Tailwind CSS</Cadre>
               <Cadre>PostgreSQL</Cadre>
-              <Cadre>IA & Machine Learning</Cadre>
-              <Cadre>FastAPI & APIRest</Cadre>
+              <Cadre>Machine Learning</Cadre>
               <Cadre>Django</Cadre>
             </div>
 
