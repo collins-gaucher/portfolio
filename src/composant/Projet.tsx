@@ -226,6 +226,7 @@ const Projet = () => {
 
             {/* Technologies */}
             <div className="mb-6 flex flex-wrap gap-2">
+              <Cadre>React</Cadre>
               <Cadre>TypeScript</Cadre>
               <Cadre>Tailwind CSS</Cadre>
             </div>
